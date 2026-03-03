@@ -1,0 +1,131 @@
+﻿# Sanitization Report
+
+- Generated: 2026-03-03 10:53:27 +08:00
+- Source: F:\Project\MiHoYoStarterGo
+- Backup: F:\Project\MiHoYoStarterGo\github_safe_backup_2026-03-03_105327_final
+
+## Stats
+- Directories created: 58
+- Files copied: 206
+- Directories skipped: 66
+- Files skipped by sensitive name: 2
+- Files skipped by binary/archive extension: 3
+- Files skipped by temp/backup naming: 32
+- Files removed by content scan: 0
+
+## Rules
+- Excluded exact directories: .git, .local, .tmp_go, .vscode, .idea, node_modules, .venv, __pycache__, build, dist, debug, tmp, bin, .pytest_cache, .models
+- Excluded directory regex: ^github_safe_backup_.*$, ^\.gocache.*$, ^\.go_cache.*$, ^\.gomodcache.*$, ^\.gotmp_build.*$
+- Excluded filenames: credentials.json
+- Excluded extensions: .exe, .dll, .pyd, .lib, .so, .dylib, .pyc, .pyo, .obj, .o, .a, .zip, .7z, .tar, .zst, .conda, .whl
+- Also excluded: .env, .env.* and editor/runtime temp suffixed files
+- Post-scan removed files containing api_secret token or non-example JSON username+password pairs
+
+## Sample Skipped Paths (up to 120)
+- dir: F:\Project\MiHoYoStarterGo\.local
+- dir: F:\Project\MiHoYoStarterGo\.tmp_go
+- dir: F:\Project\MiHoYoStarterGo\.vscode
+- dir: F:\Project\MiHoYoStarterGo\github_safe_backup_2026-03-03_104622
+- dir: F:\Project\MiHoYoStarterGo\github_safe_backup_2026-03-03_105105_lean
+- dir: F:\Project\MiHoYoStarterGo\github_safe_backup_2026-03-03_105327_final
+- dir: F:\Project\MiHoYoStarterGo\MiHoYoStarterGo\.git
+- dir: F:\Project\MiHoYoStarterGo\MiHoYoStarterGo\bin
+- dir: F:\Project\MiHoYoStarterGo\MiHoYoStarterGo\build
+- dir: F:\Project\MiHoYoStarterGo\MiHoYoStarterGo\frontend\dist
+- dir: F:\Project\MiHoYoStarterGo\MiHoYoStarterGo\frontend\node_modules
+- dir: F:\Project\MiHoYoStarterGo\subprojects\easyocr_genshin\.go_cache
+- dir: F:\Project\MiHoYoStarterGo\subprojects\easyocr_genshin\.models
+- dir: F:\Project\MiHoYoStarterGo\subprojects\easyocr_genshin\.tmp_go
+- dir: F:\Project\MiHoYoStarterGo\subprojects\easyocr_genshin\.venv
+- dir: F:\Project\MiHoYoStarterGo\subprojects\easyocr_genshin\build
+- dir: F:\Project\MiHoYoStarterGo\subprojects\easyocr_genshin\debug
+- dir: F:\Project\MiHoYoStarterGo\subprojects\easyocr_genshin\__pycache__
+- ext: F:\Project\MiHoYoStarterGo\subprojects\easyocr_genshin\easyocr_genshin.exe
+- temp: F:\Project\MiHoYoStarterGo\subprojects\easyocr_genshin\main.go.1438345127365859946
+- temp: F:\Project\MiHoYoStarterGo\subprojects\easyocr_genshin\main.go.2541957708700165424
+- temp: F:\Project\MiHoYoStarterGo\subprojects\easyocr_genshin\main.go.7956682924500160458
+- dir: F:\Project\MiHoYoStarterGo\subprojects\genshin_ocr\.models
+- dir: F:\Project\MiHoYoStarterGo\subprojects\genshin_ocr\build
+- dir: F:\Project\MiHoYoStarterGo\subprojects\genshin_ocr\debug
+- temp: F:\Project\MiHoYoStarterGo\subprojects\genshin_ocr\internal\pipeline\ocr.go.6458067596195016657
+- temp: F:\Project\MiHoYoStarterGo\subprojects\genshin_ocr\internal\pipeline\preprocess.go.8266448868672454585
+- temp: F:\Project\MiHoYoStarterGo\subprojects\genshin_ocr\internal\pipeline\preprocess.go.8757696041928569220
+- temp: F:\Project\MiHoYoStarterGo\subprojects\genshin_ocr\actions_stub.go.8777485022174663048
+- temp: F:\Project\MiHoYoStarterGo\subprojects\genshin_ocr\actions_windows.go.6398514870830205389
+- temp: F:\Project\MiHoYoStarterGo\subprojects\genshin_ocr\actions_windows.go.763466203912029330
+- name: F:\Project\MiHoYoStarterGo\subprojects\genshin_ocr\credentials.json
+- ext: F:\Project\MiHoYoStarterGo\subprojects\genshin_ocr\genshin_ocr.exe
+- temp: F:\Project\MiHoYoStarterGo\subprojects\genshin_ocr\main.go.1644140224187935798
+- temp: F:\Project\MiHoYoStarterGo\subprojects\genshin_ocr\main.go.2262552874596092167
+- temp: F:\Project\MiHoYoStarterGo\subprojects\genshin_ocr\main.go.3907511576620779948
+- temp: F:\Project\MiHoYoStarterGo\subprojects\genshin_ocr\main.go.4363417549802674205
+- temp: F:\Project\MiHoYoStarterGo\subprojects\genshin_ocr\main.go.5562571551541032698
+- dir: F:\Project\MiHoYoStarterGo\subprojects\mihoyo_integrated_suite\.gocache_build
+- dir: F:\Project\MiHoYoStarterGo\subprojects\mihoyo_integrated_suite\.gocache_build_prod
+- dir: F:\Project\MiHoYoStarterGo\subprojects\mihoyo_integrated_suite\.gocache_build_prod2
+- dir: F:\Project\MiHoYoStarterGo\subprojects\mihoyo_integrated_suite\.gocache_build_prod3
+- dir: F:\Project\MiHoYoStarterGo\subprojects\mihoyo_integrated_suite\.gocache_build_prod4
+- dir: F:\Project\MiHoYoStarterGo\subprojects\mihoyo_integrated_suite\.gocache_build_prod5
+- dir: F:\Project\MiHoYoStarterGo\subprojects\mihoyo_integrated_suite\.gocache_build_prod6
+- dir: F:\Project\MiHoYoStarterGo\subprojects\mihoyo_integrated_suite\.gocache_build_prod7
+- dir: F:\Project\MiHoYoStarterGo\subprojects\mihoyo_integrated_suite\.gocache_build_prod8
+- dir: F:\Project\MiHoYoStarterGo\subprojects\mihoyo_integrated_suite\.gocache_build_work
+- dir: F:\Project\MiHoYoStarterGo\subprojects\mihoyo_integrated_suite\.gocache_build_work2
+- dir: F:\Project\MiHoYoStarterGo\subprojects\mihoyo_integrated_suite\.gocache_build_work3
+- dir: F:\Project\MiHoYoStarterGo\subprojects\mihoyo_integrated_suite\.gocache_build_work_fix
+- dir: F:\Project\MiHoYoStarterGo\subprojects\mihoyo_integrated_suite\.gomodcache_build_prod2
+- dir: F:\Project\MiHoYoStarterGo\subprojects\mihoyo_integrated_suite\.gomodcache_build_prod4
+- dir: F:\Project\MiHoYoStarterGo\subprojects\mihoyo_integrated_suite\.gomodcache_build_prod5
+- dir: F:\Project\MiHoYoStarterGo\subprojects\mihoyo_integrated_suite\.gomodcache_build_prod6
+- dir: F:\Project\MiHoYoStarterGo\subprojects\mihoyo_integrated_suite\.gomodcache_build_prod7
+- dir: F:\Project\MiHoYoStarterGo\subprojects\mihoyo_integrated_suite\.gotmp_build
+- dir: F:\Project\MiHoYoStarterGo\subprojects\mihoyo_integrated_suite\.gotmp_build_prod
+- dir: F:\Project\MiHoYoStarterGo\subprojects\mihoyo_integrated_suite\.gotmp_build_prod2
+- dir: F:\Project\MiHoYoStarterGo\subprojects\mihoyo_integrated_suite\.gotmp_build_prod3
+- dir: F:\Project\MiHoYoStarterGo\subprojects\mihoyo_integrated_suite\.gotmp_build_prod4
+- dir: F:\Project\MiHoYoStarterGo\subprojects\mihoyo_integrated_suite\.gotmp_build_prod5
+- dir: F:\Project\MiHoYoStarterGo\subprojects\mihoyo_integrated_suite\.gotmp_build_prod6
+- dir: F:\Project\MiHoYoStarterGo\subprojects\mihoyo_integrated_suite\.gotmp_build_prod7
+- dir: F:\Project\MiHoYoStarterGo\subprojects\mihoyo_integrated_suite\.gotmp_build_prod8
+- dir: F:\Project\MiHoYoStarterGo\subprojects\mihoyo_integrated_suite\.gotmp_build_work
+- dir: F:\Project\MiHoYoStarterGo\subprojects\mihoyo_integrated_suite\.gotmp_build_work2
+- dir: F:\Project\MiHoYoStarterGo\subprojects\mihoyo_integrated_suite\.gotmp_build_work3
+- dir: F:\Project\MiHoYoStarterGo\subprojects\mihoyo_integrated_suite\.gotmp_build_work_fix
+- temp: F:\Project\MiHoYoStarterGo\subprojects\mihoyo_integrated_suite\app_logic\login_flow.go.7979891910491228065
+- temp: F:\Project\MiHoYoStarterGo\subprojects\mihoyo_integrated_suite\app_logic\login_success.go.2588944633244348354
+- dir: F:\Project\MiHoYoStarterGo\subprojects\mihoyo_integrated_suite\build
+- dir: F:\Project\MiHoYoStarterGo\subprojects\mihoyo_integrated_suite\debug
+- dir: F:\Project\MiHoYoStarterGo\subprojects\mihoyo_integrated_suite\frontend\dist
+- dir: F:\Project\MiHoYoStarterGo\subprojects\mihoyo_integrated_suite\frontend\node_modules
+- dir: F:\Project\MiHoYoStarterGo\subprojects\mihoyo_integrated_suite\genshin_ocr\.gocache_build_work
+- dir: F:\Project\MiHoYoStarterGo\subprojects\mihoyo_integrated_suite\genshin_ocr\.gocache_build_work_fix
+- dir: F:\Project\MiHoYoStarterGo\subprojects\mihoyo_integrated_suite\genshin_ocr\.gocache_build_work_fix2
+- dir: F:\Project\MiHoYoStarterGo\subprojects\mihoyo_integrated_suite\genshin_ocr\.gotmp_build_work
+- dir: F:\Project\MiHoYoStarterGo\subprojects\mihoyo_integrated_suite\genshin_ocr\.gotmp_build_work_fix
+- dir: F:\Project\MiHoYoStarterGo\subprojects\mihoyo_integrated_suite\genshin_ocr\.gotmp_build_work_fix2
+- dir: F:\Project\MiHoYoStarterGo\subprojects\mihoyo_integrated_suite\genshin_ocr\.models
+- temp: F:\Project\MiHoYoStarterGo\subprojects\mihoyo_integrated_suite\genshin_ocr\internal\pipeline\ocr.go.6458067596195016657
+- temp: F:\Project\MiHoYoStarterGo\subprojects\mihoyo_integrated_suite\genshin_ocr\internal\pipeline\preprocess.go.8266448868672454585
+- temp: F:\Project\MiHoYoStarterGo\subprojects\mihoyo_integrated_suite\genshin_ocr\internal\pipeline\preprocess.go.8757696041928569220
+- temp: F:\Project\MiHoYoStarterGo\subprojects\mihoyo_integrated_suite\genshin_ocr\actions_stub.go.8777485022174663048
+- temp: F:\Project\MiHoYoStarterGo\subprojects\mihoyo_integrated_suite\genshin_ocr\actions_windows.go.6398514870830205389
+- temp: F:\Project\MiHoYoStarterGo\subprojects\mihoyo_integrated_suite\genshin_ocr\actions_windows.go.763466203912029330
+- name: F:\Project\MiHoYoStarterGo\subprojects\mihoyo_integrated_suite\genshin_ocr\credentials.json
+- ext: F:\Project\MiHoYoStarterGo\subprojects\mihoyo_integrated_suite\genshin_ocr\genshin_ocr.exe
+- temp: F:\Project\MiHoYoStarterGo\subprojects\mihoyo_integrated_suite\genshin_ocr\main.go.1644140224187935798
+- temp: F:\Project\MiHoYoStarterGo\subprojects\mihoyo_integrated_suite\genshin_ocr\main.go.2262552874596092167
+- temp: F:\Project\MiHoYoStarterGo\subprojects\mihoyo_integrated_suite\genshin_ocr\main.go.3907511576620779948
+- temp: F:\Project\MiHoYoStarterGo\subprojects\mihoyo_integrated_suite\genshin_ocr\main.go.4363417549802674205
+- temp: F:\Project\MiHoYoStarterGo\subprojects\mihoyo_integrated_suite\genshin_ocr\main.go.5562571551541032698
+- temp: F:\Project\MiHoYoStarterGo\subprojects\mihoyo_integrated_suite\genshin_ocr\writeback_stub.go.8934049729948113993
+- temp: F:\Project\MiHoYoStarterGo\subprojects\mihoyo_integrated_suite\genshin_ocr\writeback_windows.go.950580043863272431
+- temp: F:\Project\MiHoYoStarterGo\subprojects\mihoyo_integrated_suite\logic\config.go.2363513901377667279
+- dir: F:\Project\MiHoYoStarterGo\subprojects\mihoyo_integrated_suite\tmp
+- temp: F:\Project\MiHoYoStarterGo\subprojects\mihoyo_integrated_suite\app.go.8218597259908576000
+- temp: F:\Project\MiHoYoStarterGo\subprojects\mihoyo_integrated_suite\main.go.7230095293592610538
+- dir: F:\Project\MiHoYoStarterGo\subprojects\ui_mihoyo_clone\dist
+- dir: F:\Project\MiHoYoStarterGo\subprojects\ui_mihoyo_clone\node_modules
+
+## Sample Removed by Content Scan (up to 120)
+- (none)
+
